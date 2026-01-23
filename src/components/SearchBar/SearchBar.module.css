@@ -1,0 +1,52 @@
+.header {
+  background: #4a148c;
+  width: 100%;
+  padding: 1rem 1.5rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: center;
+}
+
+.form {
+  display: flex;
+  width: 100%;
+  max-width: 720px;
+  gap: 12px;
+}
+
+.input {
+  flex: 1;
+  padding: 14px 18px;
+  font-size: 1.1rem;
+  border: 2px solid #7b1fa2;
+  border-radius: 10px;
+  outline: none;
+  background-color: #ffffff;
+  color: #212121;
+  transition: all 0.25s ease;
+}
+
+.input:focus {
+  border-color: #ab47bc;
+  box-shadow: 0 0 0 4px rgba(171, 71, 188, 0.3);
+}
+
+.searchBtn {
+  padding: 0 32px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: white;
+  background: linear-gradient(90deg, #7b1fa2, #ab47bc);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.searchBtn:hover {
+  background: linear-gradient(90deg, #9c27b0, #ce93d8);
+  transform: translateY(-1px);
+}
